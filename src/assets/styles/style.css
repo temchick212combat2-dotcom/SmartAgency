@@ -1,0 +1,341 @@
+@font-face {
+    font-family: "Jura";
+    src: url("../fonts/Jura.ttf");
+}
+html, body {
+    height: 100%;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    
+}
+
+div{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+
+h1{
+    font-family: "Jura";
+    color: white;
+    font-size: 36px;
+    text-decoration: none;
+}
+
+h2{
+    font-family: "Jura";
+    font-size: 64px;
+    text-align: center;
+    color: white;
+    text-decoration: none;
+}
+p{
+    font-family: "Jura";
+    color: white;
+    opacity: 1;
+}
+
+.start{
+    width: auto;
+    height: auto;
+    top: 0;
+    left: 0;
+    background-image: url('../img/4k-vector-skyline-4gdcpysmrekwm03v.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;  
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+a{
+    font-family: "Jura";
+    text-decoration: none;
+    color: white;
+    font-size: 24px;
+    background-image: none;
+}
+
+nav{
+    display: inline-block;
+    margin-left: 600px;
+}
+
+span{
+    font-size: 20px;
+    color:red;
+    display:block;
+    font-family: "Jura";
+}
+
+.logo{
+    display: inline-block;
+    margin-left: 20px;
+}
+
+.about_us{
+    margin-right: 20px;
+}
+
+.our_clients{
+    margin-right: 20px;
+}
+
+hr{
+    border: 1px solid rgb(44, 74, 139);
+}
+.start_text_1{
+    height: 207px;
+    width: 360px;
+    font-size: 30px;
+    text-align: left;
+    margin-left: 1000px;
+    opacity: 1;
+    text-decoration: none;
+
+}
+
+.start_text_2{
+    font-size: 30px;
+    height: 207px;
+    width: 720px;
+    opacity: 1;
+    text-decoration: none;
+}
+
+.contact_us{
+    border: none;
+    background: none;
+    font-family: "Jura";
+    color: white;
+    font-size: 60px;
+    display: block;
+    margin: 0 auto;
+}
+
+.bennefits{
+    width: auto;
+    height: auto;
+    bottom: 0;
+    top: 0;
+    left: 0;
+    background-color: black;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-image: url('../img/background-gradient-lights.jpg');
+    background-repeat: no-repeat; 
+    background-position: center;
+    background-size: cover;
+    background-blend-mode: hard-light;
+}
+
+.bens{
+    padding-left: 100px;
+    padding-right: 35px;
+    display: inline-block;
+}
+
+.bens img{
+    width: 340px;
+    height: 400px;
+}
+
+.bens p{
+    font-size: 36px;
+    text-align: left;
+}
+
+.bens div{
+    display: inline-block;
+    margin-right: 60px;
+}
+
+.services{
+    width: auto;
+    height: auto;
+    bottom: 0;
+    top: 0;
+    left: 0;
+    margin: 0;
+    padding: 0;
+    background-image: url('../img/156168-den_i_noch-nauchnaya_fantastika-cifrovoe_iskusstvo-neboskreb-zdanie-1920x1080.jpg');
+    background-repeat: no-repeat; 
+    background-position: center;
+    background-size: cover;
+}
+
+
+.serv_list img{
+    height: 350px;
+    width: 605px;
+    padding: 10px;
+    object-fit: cover;
+}
+
+.serv_list{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-gap: 20px;
+}
+
+.srv{
+    position: relative;
+    padding: 20px;
+}
+
+.srv p{
+    position: absolute;
+    font-size: 48px;
+    transform: translate(-50%, -50%);
+    top: 40%;
+    left: 50%;
+}
+
+.form{
+    width: auto;
+    height: auto;
+    bottom: 0;
+    top: 0;
+    left: 0;
+    margin: 0;
+    padding: 0;
+    background-repeat: no-repeat; 
+    background-position: center;
+    background-size: cover;
+    background-image: url('../img/abstract-gradient-neon-lights.jpg');
+}
+
+
+.form-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+.top-form {
+    margin-bottom: 20px;
+    width: 700px;
+    height: 90px;
+    opacity: 0.3;
+    font-family: "Jura";
+    font-size: 70px;
+  }
+
+.bottom-forms {
+    display: flex;
+    justify-content: space-between;
+
+  }
+
+.bottom-form {
+    margin: 0 10px;
+    width: 350px;
+    height: 75px;
+    opacity: 0.3;
+    font-size: 55px;
+  }
+
+::placeholder{
+    color: navajowhite;
+    font-family: "Jura";
+}
+
+.send{
+    width: 280px;
+    height: 140px;
+    text-align: center;
+    opacity: 0.3;
+    border: none;
+    margin-top: 30px;
+    font-family: "Jura";
+    font-size: 35px;
+    color: navajowhite;
+}
+
+.work{
+    width: auto;
+    height: auto;
+    bottom: 0;
+    top: 0;
+    left: 0;
+    margin: 0;
+    padding: 0;
+    background-repeat: no-repeat; 
+    background-position: center;
+    background-size: cover;
+    background-image: url('../img/1676556202_catherineasquithgallery-com-p-zelenii-pikselnii-fon-47.jpg');
+
+}
+
+.work_style{
+    font-family: "Jura";
+    font-size: 48px;
+    color: white;
+    text-align: left;
+    width: 738px;
+    height: 616px;
+    
+}
+
+.steps{
+    width: auto;
+    height: auto;
+    bottom: 0;
+    top: 0;
+    left: 0;
+    margin: 0;
+    padding: 0;
+    background-repeat: no-repeat; 
+    background-position: center;
+    background-size: cover;
+    background-image: url('../img/background-gradient-lights.jpg');
+    background-color: black;
+    background-blend-mode: hard-light;
+}
+
+.clients{
+    width: auto;
+    height: auto;
+    bottom: 0;
+    top: 0;
+    left: 0;
+    margin: 0;
+    padding: 0;
+    background-repeat: no-repeat; 
+    background-position: center;
+    background-size: cover;
+    background-image: url('../img/1612217993_40-p-fioletovii-fon-gorod-64.jpg');
+}
+
+.clientlogo{
+    display: flex;
+    justify-content: center;
+}
+
+.slide{
+    text-align: center;
+    margin-left: 40px;
+}
+
+
+.slide img{
+    display: flex;
+    justify-content: center;
+
+}
+.slide p{
+    text-align: center;
+}
+
+.control{
+    text-align: center;
+    border: none;
+    font-family: "Jura";
+    font-size: 30px;
+
+}
