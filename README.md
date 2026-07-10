@@ -1,5 +1,6 @@
 # My first Vue project 
-#It is simple landing page of IT HR Agency
+It is simple landing page of IT HR Agency
+I used Vue 3 Options API here
 
 ## Project setup
 ```
