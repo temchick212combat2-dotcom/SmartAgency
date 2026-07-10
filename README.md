@@ -1,4 +1,5 @@
-# finalproject
+# My first Vue project 
+#It is simple landing page of IT HR Agency
 
 ## Project setup
 ```
